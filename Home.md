@@ -1,1 +1,1 @@
-Welcome to the -team-work wiki!
+Welcome to the Team Work wiki!
