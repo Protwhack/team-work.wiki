@@ -1,3 +1,9 @@
+### 特別注意
+- PR 請開適當大小
+- 接案以安排的進度為主，多餘時間再挑想做的做
+- 若有需求問題卡關，可先上做一個段落的部分，剩的開 issue 不要等
+- 在 demo 前一天晚上開始禁止 merge code 到 demo 完
+
 ### 關於分工和任務
 - 切 tasks
 - 抓時間 / 點數
@@ -12,7 +18,7 @@
 - 請盡量在 PR 上討論，才有歷史紀錄未來可參考
 - 團隊尚小，請協助維持 PR 數量不超過六個
 
-### Git Flow
+### Git Flow (要再確認用 - 或 _)
 - feature/xxx-xxx-xxx
 - fix/xxx-xxx-xxx
 - chore/xxx-xxx-xxx
