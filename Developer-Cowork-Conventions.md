@@ -26,5 +26,5 @@
 ### Git
 - 若想整理 commit 請在 local 整理好
 - 在 PR 上 merge 請不要 squash commits
-- 在 PR 上用 merge 為主，是情況需要再使用 rebase
+- 在 PR 上用 merge 為主，視情況需要再使用 rebase
 
